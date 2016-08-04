@@ -1,3 +1,3 @@
 Welcome to the dataninja-smartdata-api-sdk-java wiki!
 
-The Data Ninja family of services provide content intelligence by analyzing text for natural language understanding. There are four main groups of services: Smart Content, Smart Sentiment, Smart Data, and Smart Learning. This repository pertains only to the Smart Sentiment services. For more information, please visit the Data Ninja website at https://dataninja.net.
+The Data Ninja family of services provide content intelligence by analyzing text for natural language understanding. There are four main groups of services: Smart Content, Smart Sentiment, Smart Data, and Smart Learning. This repository pertains only to the Smart Data services. For more information, please visit the Data Ninja website at https://dataninja.net.
